@@ -1,7 +1,3 @@
-# The Changelog of TV-Renamer releases
-
-# Changelog
-
 ### v0.5
 
 *Released on Sept 29, 2011*
