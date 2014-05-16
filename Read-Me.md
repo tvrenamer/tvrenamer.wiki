@@ -93,6 +93,6 @@ To fix this, see the output of <code>java -version</code>, the last line will sa
 
 <h2>Contributions</h2>
 
-<p>The development team numbers just 2, so anything from Java code patches to UI/UX recomendations would be gratefully received. <br />
-To contribute to the code side of things you should know Java and it would be helpful if you know some SWT and git.  The easiest way to submit changes is via a <a href="http://help.github.com/forking/">guthub pull request</a> based off the <a href="http://github.com/tvrenamer/tvrenamer/tree/devel">devel branch</a>. <br />
-If you anything else (feature requests, comments, fanmail!), <a href="http://code.google.com/p/tv-renamer/issues/entry">create a new issue</a> and set the Type label to be 'Type-Enhancement' or 'Type-Other'.</p>
+<p>The development team numbers just 2, so anything from Java code patches to UI/UX recomendations would be gratefully received.<br />
+To contribute to the code side of things you should know Java and it would be helpful if you know some SWT and git. The easiest way to submit changes is via a <a href="http://help.github.com/forking/">github pull request</a> based off the <a href="http://github.com/tvrenamer/tvrenamer/tree/master">master branch</a>.<br />
+If you have anything else (feature requests, comments, fanmail!), <a href="http://code.google.com/p/tv-renamer/issues/entry">create a new issue</a> and set the Type label to be 'Type-Enhancement' or 'Type-Other'.</p>
