@@ -4,7 +4,5 @@
 
 ## For Developers
 * [[Development Setup]]
-* [[Get Involved]]
 * [[Changelog]]
-* [[Developer Todo]]
 * [[Road Map]]
