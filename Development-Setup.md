@@ -1,10 +1,7 @@
-## Source Control
+## Process
 
-TV-Renamer uses [Git](http://git-scm.com/) for source control. The [Pro Git book](http://progit.org/book/) is really good reference.
-
-### Process
-
-The process is that a large bug/feature should be developed in a feature branch (off `master`). Once complete, it can then be reviewed and merged into `master`. Bugs and very small features (i.e. a single commit) can be committed directly to `master`.
+A large bug/feature should be developed in a feature branch (off `master`). Once complete, it can then be reviewed and merged into `master`. 
+Bugs and very small features (i.e. a single commit) can be committed directly to `master`.
 
 Commit permissions lies with a small group of friends, but if you would like to contribute changes you are more than welcome.  It is easiest if you fork the `master` branch and make your changes so we can merge it into our main codebase.  For [information on forking and pull requests on Github](http://help.github.com/forking/).
 
