@@ -1,5 +1,5 @@
 ## For Users
-* [[Read Me]]
+* [ReadMe](https://github.com/tvrenamer/tvrenamer/blob/master/README.md)
 * [[Screenshots]]
 
 ## For Developers
