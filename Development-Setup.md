@@ -1,16 +1,24 @@
-# Source Control
+## Source Control
 
-tv-renamer uses [Git](http://git-scm.com/) for source control. The [Pro Git book](http://progit.org/book/) is really good reference guide with examples and theory.
+TV-Renamer uses [Git](http://git-scm.com/) for source control. The [Pro Git book](http://progit.org/book/) is really good reference.
 
-The git repo is hosted at [Github](http://github.com/tvrenamer/tvrenamer).  Git will hold the day-to-day code, but on each release the history will be exported from git and imported into the Google Code Mercurial repo.
+### Process
 
-Development will mainly take place in the 'devel' branch.  When a release is ready, the code will be tagged and merged back into the default (master) branch.  
+The process is that a large bug/feature should be developed in a feature branch (off `master`). Once complete, it can then be reviewed and merged into `master`. Bugs and very small features (i.e. a single commit) can be committed directly to `master`.
 
-Commit permissions lies with a small group of friends, but if you would like to contribute changes you are more than welcome.  It is easiest if you fork the devel branch and make your changes so we can merge it into our main codebase.  For [information on forking and pull requests on Github](http://help.github.com/forking/).
+Commit permissions lies with a small group of friends, but if you would like to contribute changes you are more than welcome.  It is easiest if you fork the `master` branch and make your changes so we can merge it into our main codebase.  For [information on forking and pull requests on Github](http://help.github.com/forking/).
 
-# Development Tools
+### Testing
 
-## Eclipse
+Create JUnit tests for whatever 'backend' functionality you can. Please ensure that the test suite passes before committing to master or put your branch up for review and merging.
+
+### Release
+
+When we want to release we will branch master at that point and leave the branch so we can do any current version fixups.
+
+## Development Tools
+
+### Eclipse
 
 Eclipse is the IDE of choice for most Java developers. The below preference changes need to be made to the default Eclipse setup to never allow tabs in any source code:
 - Preferences -> Java -> Code Style -> Formatter.  Import and apply the 'TVRenamer Style Profile' from the file `etc/tv-renamer-formatter-profile.xml`.
@@ -21,7 +29,3 @@ The .project and .classpath files are excluded from source control.  When adding
 - Ensure that source folders are `src/main` and `src/test`
 
 On Mac OSX, you need to add `-XstartOnFirstThread` as a VM argument when running that application. See http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios
-
-# Feature Development
-
-Most new features are driven off needs from the development team and bugs raised by users.
