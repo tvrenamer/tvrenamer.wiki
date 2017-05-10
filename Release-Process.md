@@ -2,6 +2,6 @@
 1. Download Launch4j for your operating system from http://launch4j.sourceforge.net. Extract the archive to a folder above the `tvrenamer` source code (as specified in the `build.properties` file)
 1. Update `src/main/tvrenamer.version` with the new version. Beta releases are in the format `0.8b1`.
 1. Run `ant dist.all`
-1. Update the `version.html` file in the (separate) tvrenamer/tvrenamer.github.com repository. This is then available publicly at https://github.com/tvrenamer/tvrenamer.github.com/blob/master/version.html
 1. [Create a new release](https://github.com/tvrenamer/tvrenamer/releases) with release notes that include all new features and bug fixes. Upload the 6 distributions from `dist/` to the new release
+1. Update the `version.html` file in the (separate) tvrenamer/tvrenamer.github.com repository. This is then available publicly at https://github.com/tvrenamer/tvrenamer.github.com/blob/master/version.html and will show the "update available" dialog on everyone's client next time they launch. You can consider holding off on this step if you don't want to "push" out this release just yet.
 1. Tell the world and party! 🎉 🍰 🚢 
