@@ -3,5 +3,6 @@
 * [[Screenshots]]
 
 ## For Developers
+* [[Release Process]]
 * [[Development Setup]]
 * [[Changelog]]
