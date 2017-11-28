@@ -1,5 +1,5 @@
 1. Update `src/main/tvrenamer.version` with the new version. Beta releases are in the format `0.8b1`. Commit the change and push it to the github repository.
-1. Copy `build.properties.template` to `build.properties`. Notice that this contains the `launch4j.path` setting
+1. Copy `etc/build.properties.template` to `build.properties`. Notice that this contains the `launch4j.path` setting
 1. Download Launch4j for your operating system from http://launch4j.sourceforge.net. Extract the archive to a folder above the `tvrenamer` source code (as specified in the `build.properties` file)
 1. Run `ant dist.all`
 1. [Create a new release](https://github.com/tvrenamer/tvrenamer/releases) with release notes that include all new features and bug fixes. Upload the 6 distributions from `dist/` to the new release
