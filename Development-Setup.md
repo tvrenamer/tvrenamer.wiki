@@ -8,10 +8,11 @@ The most important targets in the Ant build file are `clean`, `compile`, and `te
 
 ### Run Scripts
 
-Run scripts are provided in the source code repository.  Assuming [ant](http://ant.apache.org/) and java are your path, you should be able to get a clone of the repo running on OSX by cd'ing into the repository and running:
-- ./etc/run-scripts/run-osx.sh -build
+Run scripts are provided in the source code repository.  Assuming [ant](http://ant.apache.org/) and java are in your PATH, you should be able to get a clone of the repo running on OSX by cd'ing into the repository and running:
+- `./etc/run-scripts/run-osx.sh -build`
 
 A similar script is provided for Windows, for MinGW shells, which includes [git bash](https://gitforwindows.org/)
+- `./etc/run-scripts/run-mingw.sh -build`
 
 The scripts can be trivially modified to work for Linux or Cygwin; we just haven't had occasion to do so.
 
@@ -51,7 +52,7 @@ The .project and .classpath files are excluded from source control.  When adding
 
 As described above, to run from source, you can use the scripts in `etc/run-scripts`.
 
-If you want to use your own script or environment, note that on Mac OSX, you need to add `-XstartOnFirstThread` as a VM argument when starting the application. See http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios
+If you want to use your own script or environment, note that on Mac OSX, you need to add `-XstartOnFirstThread` as a VM argument when starting the application. See [SWT Thread Access](http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios)
 
 ## Development Process
 
@@ -59,13 +60,13 @@ Any change should be developed in a feature branch (off `master`). Once complete
 
 Commit permissions lies with a small group of friends, but if you would like to contribute changes you are more than welcome.  It is easiest if you fork the `master` branch and make your changes so we can merge it into our main codebase.  For [information on forking and pull requests on Github](http://help.github.com/forking/).
 
-### Testing
-
-Create JUnit tests for whatever 'backend' functionality you can. Please ensure that the test suite passes before committing to master or put your branch up for review and merging.
-
 ### Code
 
 A uniform style over the codebase is enforced.  A few of the decisions were admittedly arbitrary, but still enforced on the premise that consistency is a benefit in and of itself.  A checkstyle configuration is kept in `etc/checks.xml`.  All code must comply with those standards to be accepted into the code base.
+
+### Testing
+
+Create JUnit tests for whatever 'backend' functionality you can. Please ensure that the test suite passes before committing to master or put your branch up for review and merging.
 
 ### Release
 
