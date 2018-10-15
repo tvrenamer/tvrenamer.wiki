@@ -3,6 +3,7 @@
 * [[Screenshots]]
 
 ## For Developers
+* [[Quick Start]]
 * [[Release Process]]
 * [[Development Setup]]
 * [[Changelog]]
