@@ -14,7 +14,7 @@ Note that TVRenamer uses Eclipse [SWT](https://www.eclipse.org/swt/), which is n
 
 ### Ant
 
-[Ant](http://ant.apache.org/) is the primary build tool and is basically required.  (You can get things to run using just an IDE, but at the very least you should verify that the project builds and all the tests pass, using the Ant build file, before committing.)
+[Ant](http://ant.apache.org/) is the primary build tool and is basically required.  (You can get things to run using just an IDE, and there's also a Gradle option, but at the very least you should verify that the project builds and all the tests pass, using the Ant build file, before committing.)
 
 The most important targets in the Ant build file are `clean`, `compile`, and `test`.
 
@@ -34,7 +34,11 @@ Feel free to use Gradle, and if you find it broken, to either fix it and submit 
 
 ### Run Scripts
 
-Run scripts are provided in the source code repository.  Assuming [ant](http://ant.apache.org/) and java are in your PATH, you should be able to get a clone of the repo running on OSX by cd'ing into the repository and running:
+Run scripts are provided in the source code repository.
+
+Again, to run, you need the libraries, which should be in the `lib` directory, and can be obtained via `ivy` by running `ant resolve`.  And, of course, that requires java and [ant](http://ant.apache.org/) being in your PATH.
+
+Once the above is set up, you should then be able to get a clone of the repo running on OSX by cd'ing into the repository and running:
 - `./etc/run-scripts/run-osx.sh -build`
 
 A similar script is provided for Windows, for MinGW shells, which includes [git bash](https://gitforwindows.org/)
