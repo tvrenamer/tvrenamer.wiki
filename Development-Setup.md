@@ -85,6 +85,32 @@ If you want to use your own script or environment, note that on Mac OSX, you nee
 
 And, be sure you're using the right SWT library for your platform.
 
+## Tricks and Tips
+
+### preloadFolder
+
+There is an undocumented feature that allows TVRenamer to automatically load all files beneath a given directory, causing it to automatically look up the information for the files it finds.  This is much faster than manually adding the folder using the button or drag-and-drop.
+
+To enable this, edit the preferences file by hand.  The preferences file is stored as `~/.tvrenamer/prefs.xml`.  (Run TVRenamer and edit the preferences via the UI, at least once, to make sure that the `prefs.xml` file is created.)
+
+Just add a line like this to prefs.xml:
+
+```  <preloadFolder>/Users/me/Movies/TV/ripped</preloadFolder>```
+
+If the folder doesn't exist, no warning is given.  To disable the feature, edit the `prefs.xml` file to either remove the line, or point it at a nonexistent/empty folder.
+
+### Test Time
+
+The jUnit tests in `TheTVDBProviderTest.java` actually go out to TheTVDB.com and download and parse information, and in fact do it on quite a number of examples.  There are a couple of smaller tests, and then `testGetEpisodeTitle` tests dozens of examples.  So, it's quite slow -- about 60 seconds for `testGetEpisodeTitle` alone.
+
+If you're running tests often, and especially if you're not working on communication with the provider, you can comment out this test (by commenting out the `@Test` annotation), or all tests in the file, or even just some of the `@BeforeClass` annotations to reduce the number of examples that are executed by `testGetEpisodeTitle`.
+
+Obviously, reinstate the code before doing final testing, though.
+
+### Logging
+
+Logging is written to stdout, and if anything goes wrong, there should be some pretty detailed logging.  Remember to check the console for any messages.
+
 ## Development Process
 
 Any change should be developed in a feature branch (off `master`). Once complete, it can then be reviewed and merged into `master`.
@@ -93,7 +119,9 @@ Commit permissions lies with a small group of friends, but if you would like to 
 
 ### Code
 
-A uniform style over the codebase is enforced.  A few of the decisions were admittedly arbitrary, but still enforced on the premise that consistency is a benefit in and of itself.  A checkstyle configuration is kept in `etc/checks.xml`.  All code must comply with those standards to be accepted into the code base.
+A uniform style over the codebase is enforced.  A few of the decisions were admittedly arbitrary, but still enforced on the premise that consistency is a benefit in and of itself.  A [checkstyle](http://checkstyle.sourceforge.net/) configuration is kept in [`etc/checks.xml`](https://github.com/tvrenamer/tvrenamer/blob/master/etc/checks.xml).  All code must comply with those standards to be accepted into the code base.
+
+Many constant values are declared in [Constants.java](https://github.com/tvrenamer/tvrenamer/blob/master/src/main/java/org/tvrenamer/model/util/Constants.java), which is imported by most files.  It is preferred that any new constant values be added there.  Keeping them all in one place makes it easier to review what we present to the user, and what "magic" values we're relying upon.
 
 ### Testing
 
