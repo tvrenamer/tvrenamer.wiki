@@ -79,7 +79,7 @@ The .project and .classpath files are excluded from source control.  When adding
 
 ## Running
 
-As described above, to run from source, you can use the scripts in `etc/run-scripts`.
+As described above, to run from source, you can use the scripts in `etc/run-scripts`.  You can also use `gradle run`.
 
 If you want to use your own script or environment, note that on Mac OSX, you need to add `-XstartOnFirstThread` as a VM argument when starting the application. See [SWT Thread Access](http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios)
 
