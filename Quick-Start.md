@@ -3,7 +3,7 @@
 * Use a run script to build and run the application:
   - On Mac OS X `./etc/run-scripts/run-osx.sh -build`
   - On Windows, using [Git Bash](https://gitforwindows.org/): `./etc/run-scripts/run-mingw.sh -build`
-    - can easily be edited for Cygwin or other similar environment
+    - could easily be edited for Cygwin or other similar environment
   - on Linux: `run-ubuntu.sh`
     - presumably runs on any Linux flavor, just hasn't been tested
 
