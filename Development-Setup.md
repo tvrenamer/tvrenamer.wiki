@@ -83,6 +83,8 @@ As described above, to run from source, you can use the scripts in `etc/run-scri
 
 If you want to use your own script or environment, note that on Mac OSX, you need to add `-XstartOnFirstThread` as a VM argument when starting the application. See [SWT Thread Access](http://stackoverflow.com/questions/7904388/swt-invalid-thread-access-on-mac-osx-eclipse-helios)
 
+And, be sure you're using the right SWT library for your platform.
+
 ## Development Process
 
 Any change should be developed in a feature branch (off `master`). Once complete, it can then be reviewed and merged into `master`.
