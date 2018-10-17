@@ -1,4 +1,5 @@
 * You need [Ant](http://ant.apache.org/) and [Ivy](http://ant.apache.org/ivy/) installed
+* You need to be on a 64-bit machine
 * run `ant resolve`
 * Use a run script to build and run the application:
   - On Mac OS X `./etc/run-scripts/run-osx.sh -build`
