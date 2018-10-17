@@ -6,6 +6,6 @@
   - On Windows, using [Git Bash](https://gitforwindows.org/): `./etc/run-scripts/run-mingw.sh -build`
     - could easily be edited for Cygwin or other similar environment
   - on Linux: `run-ubuntu.sh`
-    - presumably runs on any Linux flavor, just hasn't been tested
+    - presumably runs on any Linux flavor, just hasn't been tested outside of Ubuntu
 
 See [Development Process](https://github.com/tvrenamer/tvrenamer/wiki/Development-Setup) for more details
