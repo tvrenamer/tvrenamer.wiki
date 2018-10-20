@@ -46,6 +46,8 @@ A similar script is provided for Windows, for MinGW shells, which includes [git 
 
 And, there is one for Ubuntu, called, you guessed it, `run-ubuntu.sh`.
 
+_These scripts assume a 64-bit architecture.  If you are on a 32-bit machine, you would need to edit the swt library that is used._
+
 In that same directory is a script called `run-linux.sh`, but that is intended for use with an uberjar.  It's part of the distribution.  It's not used during development.
 
 The scripts can be trivially modified to other flavors (Cygwin, other Linuxes, ...); we just haven't had occasion to do so.
