@@ -1,6 +1,6 @@
-## Main Window (Windows 7)
+## Main Window (Windows)
 ### Showing old name, new name, and rename status
-[[tvrenamer-0.5b2.png]]
+[[tvrenamer-1.0.png]]
 
 ## Preferences Window (Ubuntu Linux)
 ### Showing the available options and tooltips
